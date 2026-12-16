@@ -40,12 +40,31 @@
           <g class="pulse right" stroke="url(#warmR)"><use href="#rt" stroke-width="8" filter="url(#glow)"/><use href="#rt" stroke-width="2.6"/></g>
           <g class="pulse left" stroke="url(#warmL)"><use href="#lt" stroke-width="8" filter="url(#glow)"/><use href="#lt" stroke-width="2.6"/></g>
         </svg>
-        <a class="plaque creative-plaque" href="#creative-direction" data-go="creative-direction" aria-label="Creative direction, enter on the right"></a>
+        <a class="plaque creative-plaque" href="#campaigns" data-go="campaigns" aria-label="Creative direction, enter on the right"></a>
         <a class="plaque contact-plaque" href="#contact" data-go="contact" aria-label="Contact, enter on the left"></a>
       </div>
     </section>
 
-    <section id="creative-direction" class="panel chapter direction" aria-labelledby="direction-title" data-name="Creative direction" inert>
+    <section id="campaigns" class="panel chapter campaigns" aria-labelledby="campaign-title" data-name="Campaigns &amp; Film" inert>
+      <div class="reel-layout">
+        <div class="reel-heading"><h2 id="campaign-title" tabindex="-1">Campaigns &amp; film</h2>
+        <div class="reel-buttons" role="group" aria-label="Film reel controls"><button id="reel-prev" aria-label="Previous photograph">Prev</button><button id="reel-next" aria-label="Next photograph">Next</button></div></div>
+        <div class="film-gate"><div class="film-track" role="region" aria-label="Film reel, swipe sideways or use arrow keys" tabindex="0">
+          <img src="assets/reel/IMG_2245.jpeg" width="702" height="598" alt="Quic-Klean sneaker wipes beside red and white sneakers" draggable="false">
+          <img src="assets/reel/IMG_2247.jpeg" width="1102" height="1592" alt="Portrait of a man wearing Ray-Ban glasses" draggable="false">
+          <img src="assets/reel/IMG_2250.jpeg" width="1251" height="922" alt="Ice-cold Corona Hard Seltzer with raspberries and lime" draggable="false">
+          <img src="assets/reel/IMG_2249.jpeg" width="1227" height="948" alt="A yellow handbag framed against a red coat" draggable="false">
+          <img src="assets/reel/IMG_2248.jpeg" width="1175" height="1105" alt="A woman in profile double-exposed with the New York skyline" draggable="false">
+        </div></div>
+        <div class="reel-copy">
+          <p>It could be the anticipation of that first sip of an ice-cold Corona. The confidence that comes with a pair of Ray-Bans. The pride of stepping out in fresh sneakers and wanting to keep them that way. In a feature film, it could be a single look that says what a character can’t.</p>
+          <p>At Rhino House Media, creative direction starts with understanding what you want your audience to feel. For brands, we find what makes a product matter to the person buying it and build the campaign around that. For producers, we take the feeling on the page and give it a visual language that carries from the opening frame to the final cut.</p>
+        </div>
+        <button class="reel-read">Read on</button>
+      </div>
+    </section>
+
+    <section id="creative-direction" class="panel chapter direction" aria-labelledby="direction-title" data-name="Behave Like a Brand" inert>
       <div class="room-track">
         <div class="series-wall">
           <figure class="series-art">
@@ -62,25 +81,6 @@
           <p class="room-questions"><span>What matters to your customer in this moment?</span> <span>What would give them a reason to act?</span></p>
           <p>Those answers shape the strategy, the concept, and the work we produce. Your audience gets something worth paying attention to. Your brand gives them a reason to take the next step.</p>
         </div>
-      </div>
-    </section>
-
-    <section id="campaigns" class="panel chapter campaigns" aria-labelledby="campaign-title" data-name="Campaigns" inert>
-      <div class="reel-layout">
-        <div class="reel-heading"><h2 id="campaign-title" tabindex="-1">Campaigns &amp; film</h2>
-        <div class="reel-buttons" role="group" aria-label="Film reel controls"><button id="reel-prev" aria-label="Previous photograph">Prev</button><button id="reel-next" aria-label="Next photograph">Next</button></div></div>
-        <div class="film-gate"><div class="film-track" role="region" aria-label="Film reel, swipe sideways or use arrow keys" tabindex="0">
-          <img src="assets/reel/IMG_2245.jpeg" width="702" height="598" alt="Quic-Klean sneaker wipes beside red and white sneakers" draggable="false">
-          <img src="assets/reel/IMG_2247.jpeg" width="1102" height="1592" alt="Portrait of a man wearing Ray-Ban glasses" draggable="false">
-          <img src="assets/reel/IMG_2250.jpeg" width="1251" height="922" alt="Ice-cold Corona Hard Seltzer with raspberries and lime" draggable="false">
-          <img src="assets/reel/IMG_2249.jpeg" width="1227" height="948" alt="A yellow handbag framed against a red coat" draggable="false">
-          <img src="assets/reel/IMG_2248.jpeg" width="1175" height="1105" alt="A woman in profile double-exposed with the New York skyline" draggable="false">
-        </div></div>
-        <div class="reel-copy">
-          <p>It could be the anticipation of that first sip of an ice-cold Corona. The confidence that comes with a pair of Ray-Bans. The pride of stepping out in fresh sneakers and wanting to keep them that way. In a feature film, it could be a single look that says what a character can’t.</p>
-          <p>At Rhino House Media, creative direction starts with understanding what you want your audience to feel. For brands, we find what makes a product matter to the person buying it and build the campaign around that. For producers, we take the feeling on the page and give it a visual language that carries from the opening frame to the final cut.</p>
-        </div>
-        <button class="reel-read">Read on</button>
       </div>
     </section>
 
@@ -131,15 +131,15 @@
     <span class="counter" aria-hidden="true"><span id="current-number">01</span> / 05</span>
     <div class="marks">
       <a href="#studio" data-go="studio" aria-label="Studio" aria-current="page"></a>
-      <a href="#creative-direction" data-go="creative-direction" aria-label="Creative direction"></a>
-      <a href="#campaigns" data-go="campaigns" aria-label="Campaigns"></a>
+      <a href="#campaigns" data-go="campaigns" aria-label="Campaigns &amp; Film"></a>
+      <a href="#creative-direction" data-go="creative-direction" aria-label="Behave Like a Brand"></a>
       <a href="#production" data-go="production" aria-label="Production"></a>
       <a href="#contact" data-go="contact" aria-label="Contact"></a>
     </div>
   </nav>
   <nav class="side-nav" aria-label="Move between sections">
     <a id="prev" href="#contact" aria-label="Previous section, Contact"><i aria-hidden="true"></i><span>Contact</span></a>
-    <a id="next" href="#creative-direction" aria-label="Next section, Creative direction"><span>Creative direction</span><i aria-hidden="true"></i></a>
+    <a id="next" href="#campaigns" aria-label="Next section, Campaigns &amp; Film"><span>Campaigns &amp; Film</span><i aria-hidden="true"></i></a>
   </nav>
   <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
   <noscript><style>.home .plaque,.side-nav,.position{display:none}</style><div class="no-script"><a href="mailto:Studio@rhinohousemedia.com">Contact the studio</a><a href="https://vimeo.com/914175807">Watch the reel</a></div></noscript>

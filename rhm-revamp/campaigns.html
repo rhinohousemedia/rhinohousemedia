@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Campaigns &amp; film | Rhino House Media</title>
   <meta name="theme-color" content="#080505">
-  <meta name="description" content="Explore Rhino House Media’s creative direction for brand campaigns and film trailers.">
+  <meta name="description" content="Explore Rhino House Media’s creative direction for campaigns, commercials, and films.">
   <link rel="preload" href="campaigns/room.webp" as="image">
   <link rel="stylesheet" href="studio.css">
   <link rel="stylesheet" href="campaigns.css">
@@ -18,16 +18,30 @@
   </div>
   <a class="home" href="../">Back to Studio</a>
   <nav class="index" aria-label="Studio sections">
-    <span class="counter" aria-hidden="true">03 / 05</span>
+    <span class="counter" aria-hidden="true">02 / 05</span>
     <a href="../" aria-label="Studio"></a>
-    <a href="creative-direction.html" aria-label="Creative Direction"></a>
-    <a href="campaigns.html" aria-label="Campaigns" aria-current="page"></a>
+    <a href="campaigns.html" aria-label="Campaigns &amp; Film" aria-current="page"></a>
+    <a href="creative-direction.html" aria-label="Behave Like a Brand"></a>
     <a href="../production-contact.html#production" aria-label="Production"></a>
     <a href="../production-contact.html#contact" aria-label="Contact"></a>
   </nav>
   <div class="layout">
     <header>
-      <h1>Campaigns &amp; film</h1>
+      <h1>
+        <span class="sr">Campaigns &amp; Film</span>
+        <svg viewBox="0 105 1536 280" aria-hidden="true">
+          <defs>
+            <clipPath id="plaque"><path d="M36 144L65 111H1485L1516 144V347L1486 379H65L36 348Z"/></clipPath>
+            <radialGradient id="bulb"><stop stop-color="#441606"/><stop offset=".48" stop-color="#702b0e"/><stop offset="1" stop-color="#903805" stop-opacity="0"/></radialGradient>
+          </defs>
+          <image href="marquee.jpg" width="1536" height="512" clip-path="url(#plaque)"/>
+          <g fill="url(#bulb)">
+            <circle class="filament" cx="1003" cy="194" r="18"/>
+            <circle class="filament" cx="1039" cy="224" r="17"/>
+            <circle class="filament" cx="1006" cy="309" r="18"/>
+          </g>
+        </svg>
+      </h1>
       <div class="controls" role="group" aria-label="Film reel controls">
         <button type="button" aria-controls="reel" aria-label="Previous photograph" id="prev" disabled>Prev</button>
         <button type="button" aria-controls="reel" aria-label="Next photograph" id="next">Next</button>
@@ -46,12 +60,23 @@
       <div class="bounce" aria-hidden="true"></div>
     </div>
     <div class="description">
-      <p>Whether it’s a brand campaign or an extended trailer for a film, we figure out what the audience should feel.</p>
-      <p>Then we decide what to show, what to say, and what to leave out.</p>
+      <p class="sr">Across campaigns, commercials, and films, we shape how each story is told from the first idea to the finished frame.</p>
+      <svg class="wide" aria-hidden="true" viewBox="0 0 2900 468">
+        <defs><image id="type" width="1672" height="941" href="lettering.png"/></defs>
+        <svg x="7" y="0" width="1340" height="148" viewBox="78 116 1340 148"><use href="#type"/></svg>
+        <svg x="1360" y="11" width="1536" height="132" viewBox="76 264 1536 132"><use href="#type"/></svg>
+        <svg x="474" y="169" width="1537" height="135" viewBox="80 395 1537 135"><use href="#type"/></svg>
+        <svg x="2020" y="166" width="391" height="116" viewBox="77 528 391 116"><use href="#type"/></svg>
+        <svg x="179" y="331" width="1120" height="116" viewBox="480 528 1120 116"><use href="#type"/></svg>
+        <svg x="1310" y="337" width="1411" height="118" viewBox="78 655 1411 118"><use href="#type"/></svg>
+      </svg>
+      <svg class="narrow" aria-hidden="true" viewBox="74 111 1544 666">
+        <image width="1672" height="941" href="lettering.png"/>
+      </svg>
     </div>
   </div>
-  <a class="previous edge" href="creative-direction.html" aria-label="Previous section, Creative Direction"></a>
-  <a class="next edge" href="../production-contact.html#production" aria-label="Next section, Production"></a>
+  <a class="previous edge" href="../" aria-label="Previous section, Studio"></a>
+  <a class="next edge" href="creative-direction.html" aria-label="Next section, Behave Like a Brand"></a>
   <button class="transport" type="button" aria-label="Pause motion" title="Pause motion"><span></span></button>
 </main>
 </body>

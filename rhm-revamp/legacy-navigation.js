@@ -45,13 +45,6 @@
   const compactRoom = matchMedia("(max-width:760px),(max-aspect-ratio:4/5),(max-height:540px) and (max-width:960px)");
   const approachId = "creative-approach";
   function neighbor(step) {
-    if (compactRoom.matches) {
-      if (active === roomIndex) {
-        if (step > 0 && room.dataset.view !== "approach") return [approachId,"Our approach"];
-        if (step < 0 && room.dataset.view === "approach") return [room.id,"The series"];
-      }
-      if (step < 0 && active === roomIndex+1) return [approachId,"Our approach"];
-    }
     const panel=panels[wrap(active+step)];
     return [panel.id,panel.dataset.name];
   }
