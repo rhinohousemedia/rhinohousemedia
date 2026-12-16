@@ -1,0 +1,81 @@
+body{background:#05090e;overflow:auto}
+.direction{
+  --center:28%;
+  --film:min(40vw,56.264dvh,590px);
+  --print:min(37vw,65dvh,640px);
+  background:#080e16;
+  min-height:350px;
+  color:#fff7ef;
+}
+#spill,.screen,.screen video,.direction::after,.direction::before{position:absolute;display:block;inset:0;width:100%;height:100%}
+#spill{filter:blur(3px);transform:scale(1.003)}
+.direction::before{
+  content:"";z-index:1;
+  background:linear-gradient(90deg,#04070cb0,transparent calc(var(--center) - var(--film) * .5) calc(var(--center) + var(--film) * .5),#060a10e5 60%,#05080c 100%);
+}
+.screen{
+  margin:0;left:var(--center);top:50%;height:auto;width:var(--film);
+  aspect-ratio:512/910;transform:translate(-50%,-50%);z-index:1;
+  mask-image:linear-gradient(90deg,transparent,#000 6% 94%,transparent),linear-gradient(transparent,#000 12% 85%,transparent);
+  mask-composite:intersect;
+}
+.screen video{object-fit:contain;cursor:pointer}
+.direction::after{
+  content:"";z-index:1;pointer-events:none;
+  background:linear-gradient(#020508ba,transparent 16% 80%,#020508dd);
+}
+.home,.direction .index,.player{z-index:4;text-shadow:0 1px 8px #000}
+.home{
+  position:absolute;left:var(--gutter);top:max(12px,calc(5vh - 18px),env(safe-area-inset-top));
+  display:flex;align-items:center;height:38px;font-size:.875rem;letter-spacing:.035em
+}
+.home:hover,.player button:hover{color:#ff947e}
+.copy{position:absolute;z-index:2;left:53%;width:var(--print);top:50%;transform:translateY(-50%)}
+.copy h1{margin:0 0 clamp(18px,3.6vh,48px);font-size:clamp(.875rem,1.04vw,1.15rem);font-weight:600;letter-spacing:.24em;text-transform:uppercase}
+.copy h2{margin:0}
+.copy img{width:100%;display:block}
+.copy p{margin:clamp(18px,3.4vh,42px) 0 0;line-height:1.5;color:#d4d8dc;max-width:37ch;font-size:clamp(1rem,1.43vw,1.5rem);letter-spacing:-.016em}
+.player{
+  position:absolute;left:var(--center);transform:translateX(-50%);bottom:calc(var(--bottom) - 12px);
+  display:flex;align-items:center;gap:16px;width:clamp(300px,32vw,490px)
+}
+.player button{display:flex;align-items:center;gap:9px;color:inherit;background:none;border:0;font:500 .875rem Arial,sans-serif;cursor:pointer;min-height:44px;padding:0;white-space:nowrap;text-shadow:inherit}
+.player svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+#play{min-width:77px}
+#play path,.on,#sound.enabled .off{display:none}
+#play[data-state="play"] .play,#play[data-state="pause"] .pause,#play[data-state="replay"] .replay,#sound.enabled .on{display:block}
+.timeline{height:2px;flex:1;background:#ffffff4d}
+.timeline i{display:block;width:100%;height:100%;background:#ef392c;transform:scaleX(0);transform-origin:left}
+@media(min-aspect-ratio:2/1){
+  .direction{--center:31%;--print:min(37vw,78dvh,640px)}
+  .copy{left:50%}
+}
+@media(max-aspect-ratio:1/1),(max-width:680px) and (orientation:portrait){
+  .direction{--center:50%;--film:min(100vw,56.264dvh);--gutter:5vw;min-height:480px}
+  .direction::before{background:linear-gradient(0deg,#060b11a1,transparent 22% 80%,#060a10af)}
+  .direction::after{background:linear-gradient(#02060bc4,transparent 14% 75%,#030609df)}
+  .copy{left:50%;top:83%;width:auto;transform:translate(-50%,-50%);text-align:center}
+  .copy h1,.copy p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+  .copy h2{font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.26em;white-space:nowrap;text-shadow:0 2px 8px black}
+  .copy h2 img{display:none}
+  .copy h2::after{content:"Coming soon"}
+  .copy{opacity:0}
+  .revealed .copy{opacity:1;transition:opacity .55s}
+  .direction .edge{top:83%;width:44px}
+  .direction .previous{left:calc(var(--gutter) - 10px)}
+  .direction .next{right:calc(var(--gutter) - 10px)}
+  .player{width:min(90%,500px);bottom:max(10px,calc(env(safe-area-inset-bottom) + 4px),3dvh)}
+  .direction .index,.home{top:max(10px,env(safe-area-inset-top),3dvh);height:44px}
+  .direction .index{right:var(--gutter);transform:none}
+  .direction .index a{width:clamp(24px,6.3vw,34px)}
+  .counter{margin-right:8px}
+}
+@media(orientation:landscape) and (max-height:560px){
+  .direction{--film:min(39vw,55dvh);--print:39vw}
+  .home,.direction .index{top:0}
+  .copy h1{margin-bottom:12px;letter-spacing:.13em}
+  .copy h2{width:min(100%,58dvh)}
+  .copy p{margin-top:12px;font-size:1rem;line-height:1.3}
+  .player{bottom:0;width:40vw;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){.revealed .copy{transition:none}}
