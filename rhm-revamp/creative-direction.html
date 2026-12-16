@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070c12">
+  <title>Behave Like a Brand — Creative Direction | Rhino House Media</title>
+  <meta name="description" content="Coming soon from Rhino House Media. Behave Like a Brand breaks down the thinking behind major brand moves in 45 seconds.">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="direction.css">
+  <script defer src="direction.js"></script>
+</head>
+<body>
+<main class="direction">
+  <canvas id="spill" aria-hidden="true" width="240" height="180"></canvas>
+  <figure class="screen">
+    <video muted playsinline preload="metadata" poster="title.webp" src="behave.mp4" aria-label="Behave Like a Brand title sequence" aria-describedby="description"></video>
+    <figcaption class="sr" id="description">A blueprint transforms into a steel octagon. The words Behave Like a Brand lift off the floor and lock into place to music and mechanical sound effects.</figcaption>
+  </figure>
+  <a href="../" class="home">Back to Studio</a>
+  <nav class="index" aria-label="Studio sections">
+    <span class="counter" aria-hidden="true">02 / 05</span>
+    <a href="../" aria-label="Studio"></a>
+    <a href="creative-direction.html" aria-current="page" aria-label="Creative Direction"></a>
+    <a href="campaigns.html" aria-label="Campaigns"></a>
+    <a href="../production-contact.html#production" aria-label="Production"></a>
+    <a href="../production-contact.html#contact" aria-label="Contact"></a>
+  </nav>
+  <a class="previous edge" href="../" aria-label="Previous section, Studio"></a>
+  <a class="next edge" href="campaigns.html" aria-label="Next section, Campaigns"></a>
+  <section class="copy">
+    <h1>Behave Like a Brand</h1>
+    <h2><img src="coming.svg" alt="Coming Soon"></h2>
+    <p>In 45 seconds, we break down one big brand move, why it worked or backfired, and what you can take from it.</p>
+  </section>
+  <div class="player">
+    <button id="play" aria-label="Play" data-state="play">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="play" d="M6 3L21 12 6 21Z" fill="currentColor" stroke="none"/>
+        <path class="pause" d="M7 4V20 M17 4V20" stroke-width="3"/>
+        <path class="replay" d="M3.5 3V9H9.5 M3.7 8.5A9 9 0 1 1 3.6 15"/>
+      </svg><span>Play</span>
+    </button>
+    <div class="timeline" aria-hidden="true"><i></i></div>
+    <button id="sound" aria-label="Play from start with sound">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M2 9H6L11 5V19L6 15H2Z"/>
+        <path class="off" d="M16 9L22 15M16 15L22 9"/>
+        <path class="on" d="M15 8Q18 12 15 16 M18 5Q24 12 18 19"/>
+      </svg><span>Sound off</span>
+    </button>
+  </div>
+</main>
+</body>
+</html>

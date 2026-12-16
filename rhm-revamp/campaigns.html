@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Campaigns &amp; film | Rhino House Media</title>
+  <meta name="theme-color" content="#080505">
+  <meta name="description" content="Explore Rhino House Media’s creative direction for brand campaigns and film trailers.">
+  <link rel="preload" href="campaigns/room.webp" as="image">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="campaigns.css">
+  <script defer src="campaigns.js"></script>
+</head>
+<body>
+<main class="campaigns">
+  <div class="room" aria-hidden="true">
+    <div class="light red"></div><div class="light gold"></div><div class="haze"></div>
+  </div>
+  <a class="home" href="../">Back to Studio</a>
+  <nav class="index" aria-label="Studio sections">
+    <span class="counter" aria-hidden="true">03 / 05</span>
+    <a href="../" aria-label="Studio"></a>
+    <a href="creative-direction.html" aria-label="Creative Direction"></a>
+    <a href="campaigns.html" aria-label="Campaigns" aria-current="page"></a>
+    <a href="../production-contact.html#production" aria-label="Production"></a>
+    <a href="../production-contact.html#contact" aria-label="Contact"></a>
+  </nav>
+  <div class="layout">
+    <header>
+      <h1>Campaigns &amp; film</h1>
+      <div class="controls" role="group" aria-label="Film reel controls">
+        <button type="button" aria-controls="reel" aria-label="Previous photograph" id="prev" disabled>Prev</button>
+        <button type="button" aria-controls="reel" aria-label="Next photograph" id="next">Next</button>
+      </div>
+    </header>
+    <div class="gate">
+      <section id="reel" tabindex="0" aria-label="Film reel, swipe sideways or use arrow keys">
+        <div class="film">
+          <figure style="--ratio:0.687;--zoom:1.041"><img draggable="false" src="campaigns/ray-ban.jpg" alt="Portrait of a man wearing Ray-Ban aviator glasses"></figure>
+          <figure style="--ratio:1.071;--zoom:1.038"><img draggable="false" src="campaigns/new-york.jpg" alt="A woman in profile double-exposed with the New York skyline at sunset"></figure>
+          <figure style="--ratio:1.365;--zoom:1.064"><img draggable="false" src="campaigns/corona.jpg" alt="Corona Hard Seltzer with raspberries and lime"></figure>
+          <figure style="--ratio:1.174;--zoom:1"><img draggable="false" src="campaigns/quic-klean.jpg" alt="Quic Klean sneaker wipes beside red and white sneakers"></figure>
+          <figure style="--ratio:1.315;--zoom:1.054"><img draggable="false" src="campaigns/handbag.jpg" alt="Woman in red holding a yellow handbag"></figure>
+        </div>
+      </section>
+      <div class="bounce" aria-hidden="true"></div>
+    </div>
+    <div class="description">
+      <p>Whether it’s a brand campaign or an extended trailer for a film, we figure out what the audience should feel.</p>
+      <p>Then we decide what to show, what to say, and what to leave out.</p>
+    </div>
+  </div>
+  <a class="previous edge" href="creative-direction.html" aria-label="Previous section, Creative Direction"></a>
+  <a class="next edge" href="../production-contact.html#production" aria-label="Next section, Production"></a>
+  <button class="transport" type="button" aria-label="Pause motion" title="Pause motion"><span></span></button>
+</main>
+</body>
+</html>
