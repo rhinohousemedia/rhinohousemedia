@@ -56,9 +56,8 @@ body{background:#05090e;overflow:auto}
   .direction::after{background:linear-gradient(#02060bc4,transparent 14% 75%,#030609df)}
   .copy{left:50%;top:83%;width:auto;transform:translate(-50%,-50%);text-align:center}
   .copy h1,.copy p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
-  .copy h2{font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.26em;white-space:nowrap;text-shadow:0 2px 8px black}
-  .copy h2 img{display:none}
-  .copy h2::after{content:"Coming soon"}
+  .copy h2{width:min(40vw,20dvh);filter:drop-shadow(0 2px 6px #000b)}
+  .copy{top:81%}
   .copy{opacity:0}
   .revealed .copy{opacity:1;transition:opacity .55s}
   .direction .edge{top:83%;width:44px}
@@ -79,3 +78,7 @@ body{background:#05090e;overflow:auto}
   .player{bottom:0;width:40vw;gap:8px}
 }
 @media(prefers-reduced-motion:reduce){.revealed .copy{transition:none}}
+@media (min-aspect-ratio:1/2) and (max-aspect-ratio:1/1){
+  .screen{top:46.5%}
+  .copy,.direction .edge{top:82%}
+}
