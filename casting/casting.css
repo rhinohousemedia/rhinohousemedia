@@ -84,3 +84,17 @@ em{font-style:italic;letter-spacing:-.045em}
   .action:hover svg{transform:rotate(90deg)}
 }
 h1,h2{font-variation-settings:"opsz" 44}
+
+/* Updated casting campaign portrait and announcement */
+#portrait{width:58vw;top:6svh;right:0;opacity:.78;mask-image:linear-gradient(to bottom,#000 22%,rgba(0,0,0,.82) 58%,transparent 92%)}
+#scene:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080808 0%,rgba(8,8,8,.48) 49%,transparent 100%);pointer-events:none}
+h1.short-notice{font-size:clamp(3.2rem,16vw,6rem);font-weight:650;line-height:.94;letter-spacing:-.05em;margin:.4em 0 .55em -.035em}
+.info p+p{margin-top:.46em}
+.info .footage{margin-top:.56em}
+@media(min-width:560px) and (max-aspect-ratio:9/10){#portrait{width:47vw;top:4svh}}
+@media(min-width:760px) and (min-aspect-ratio:9/10), (min-width:1000px){
+  #portrait{width:min(34vw,520px);top:2svh;opacity:.86;mask-image:linear-gradient(to bottom,#000 38%,transparent 100%)}
+  #scene:after{background:linear-gradient(90deg,#080808 0%,rgba(8,8,8,.5) 48%,transparent 100%)}
+  #intro{max-width:62vw}
+  h1.short-notice{font-size:clamp(5rem,9vw,9rem)}
+}
