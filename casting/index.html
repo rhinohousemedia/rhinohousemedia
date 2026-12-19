@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Open Casting. — Rhino House Media</title>
+  <meta name="description" content="Independent narrative short. NYC / Long Island. Filming the week of December 21, 2026. Unpaid production.">
+  <link rel="preload" as="font" href="/casting/bodoni-normal.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="/casting/bodoni-italic.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="/casting/space.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/casting/portrait.webp">
+  <link rel="stylesheet" href="/casting/casting.css">
+  <script defer src="/casting/lighting.js"></script>
+  <script defer src="/casting/application.js"></script>
+</head>
+<body>
+  <div id="scene" aria-hidden="true">
+    <img id="portrait" src="/casting/portrait.webp" alt="" fetchpriority="high" width="864" height="1536">
+    <canvas id="light"></canvas>
+    <canvas id="grain" width="200" height="200"></canvas>
+  </div>
+  <header>
+    <div class="brand" aria-label="Rhino House Media">
+      <svg aria-hidden="true" viewBox="0 0 42 25" fill="currentColor"><path d="M0 25 12 0h8L8 25zm11 0L23 0h8L19 25zm11 0L34 0h8L30 25z"/></svg>
+      Rhino House Media
+    </div>
+    <button id="motion" type="button" aria-label="Pause motion" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M7.5 5.5h3v13h-3zm6 0h3v13h-3z"/><path class="play" d="M8 5v14l11-7z"/></svg>
+    </button>
+  </header>
+  <main>
+    <section id="intro" aria-labelledby="question">
+      <p class="eyebrow">Open Casting.</p>
+      <h1 id="question" aria-label="Does your acting reel reflect what you’re capable of?"><span>Does your acting</span> <span>reel reflect what</span> <span>you’re <em>capable of?</em></span></h1>
+      <div class="info">
+        <p class="category"><span>Independent narrative short.</span> <span>NYC / Long Island.</span></p>
+        <p>Filming the week of December 21, 2026. <span class="terms">Unpaid production.</span></p>
+        <p class="footage">Professionally edited acting reel footage targeted for delivery before <span>January 1, 2027.</span></p>
+      </div>
+      <button class="action" id="apply" type="button" aria-controls="application" aria-expanded="false">Submit for consideration.<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M1 9h16M9 1v16"/></svg></button>
+      <noscript><p>Please enable JavaScript to open the application.</p></noscript>
+    </section>
+    <section id="application" aria-labelledby="form-title" hidden>
+      <button class="close" type="button" id="back">Casting details <span aria-hidden="true">×</span></button>
+      <h2 id="form-title" tabindex="-1">Submit for <em>consideration.</em></h2>
+      <div id="entry"></div>
+      <p id="status" role="status"></p>
+      <button class="close" id="retry" type="button" hidden>Reload form</button>
+    </section>
+    <section id="thanks" hidden>
+      <h2 tabindex="-1">Submission <em>received.</em></h2>
+      <p>Selected applicants will be contacted directly.</p>
+    </section>
+  </main>
+</body>
+</html>
